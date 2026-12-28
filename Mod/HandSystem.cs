@@ -35,6 +35,11 @@ namespace Karatula
         [Preserve]
         protected override void OnUpdate()
         {
+            try { Work(); } catch (Exception e) { Enabled = false; _held = Entity.Null; Mod.Log.Error(e, "Karatula: the help with placing stopped"); }
+        }
+
+        private void Work()
+        {
             var p = _tools.activeTool is ObjectToolSystem ? _tools.activePrefab : null; var now = Entity.Null;
             if (Board(p)) _prefabs.TryGetEntity(p, out now);
             if (now == _held) return;
@@ -100,6 +105,11 @@ namespace Karatula
         protected override void OnUpdate()
         {
             if (!_tool.Holding || _shown.IsEmptyIgnoreFilter) return;
+            try { Mark(); } catch (Exception e) { Enabled = false; Mod.Log.Error(e, "Karatula: the help with placing stopped"); }
+        }
+
+        private void Mark()
+        {
             using (var temps = _shown.ToComponentDataArray<Temp>(Unity.Collections.Allocator.Temp))
             using (var refs = _shown.ToComponentDataArray<PrefabRef>(Unity.Collections.Allocator.Temp))
                 for (int i = 0; i < refs.Length; i++)

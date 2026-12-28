@@ -27,7 +27,13 @@ Where somebody sees them: near a junction, along a wide road or in sight of a hi
 
 Under Options, Karatula: switch it off, choose how many, choose between brands, movies and the game's own ads, or take them all down.
 
-[Kalye](https://github.com/archondigital-modding/kalye-row-buildings) buildings have places of their own for billboards and use the ones from here. Neither mod needs the other.
+Kalye, a pack of Manila row buildings that is not out yet, has places of its own for billboards and uses the ones from here. Neither mod needs the other.
+
+## Good to know
+
+- A save remembers the billboards in it. Try it on a copy of your city first, and keep the mod installed for cities that use it.
+- Before you remove the mod: "Take them all down" under Options, bulldoze the ones you placed yourself, and save.
+- It puts billboards up by itself from the start. Switch that off under Options if you only want to place them by hand.
 
 ## Your own picture
 
@@ -43,6 +49,12 @@ Under Options, Karatula: switch it off, choose how many, choose between brands, 
 1. Close the game. Import the folders in `Assets/` with the asset editor. All of them have to be there while you do: they share their textures.
 2. `dotnet build Mod/Karatula.csproj -c Release -p:ManagedPath="<game>/Cities2_Data/Managed"`
 3. Copy `Mod/bin/Release/Karatula.dll` to `Mods/Karatula/` in the game's user folder. `Logs/Karatula.log` says how many billboards there are and where they went up.
+
+To put both into one folder, the way players get it: `python tools/pack.py Mod/bin/Release <user folder>/ImportedData Karatula`. Do not keep that folder in `Mods` next to the imported ones, or everything loads twice.
+
+## Security
+
+The mod does not go online and writes no files except its own options. What it can and cannot do, and how to report a problem, is in [SECURITY.md](SECURITY.md).
 
 ## AI disclosure
 

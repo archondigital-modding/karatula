@@ -110,8 +110,15 @@ namespace Karatula
             Enabled = mode == GameMode.Game; _queue.Clear(); _probe = null; _fresh = true; _isBoard.Clear(); _told = _put = _felt = _looks = _tick = _crowded = _unknown = _said = 0; _why.Clear(); TakeAllDown = false; RaySystem.Lines.Clear();
         }
 
+        /// <summary>If something goes wrong it stops until a city is loaded again, instead of failing every frame. Billboards that are up stay up.</summary>
         [Preserve]
         protected override void OnUpdate()
+        {
+            try { Work(); }
+            catch (Exception e) { Enabled = false; _probe = null; _queue.Clear(); RaySystem.Lines.Clear(); Mod.Log.Error(e, "Karatula: no more billboards go up by themselves until a city is loaded again"); }
+        }
+
+        private void Work()
         {
             var options = Mod.Options; if (options == null) return;
             if (TakeAllDown) { TakeAllDown = false; Clear(options); }
