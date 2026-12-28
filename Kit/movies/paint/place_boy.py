@@ -1,5 +1,5 @@
 import cv2,numpy as np
-b=cv2.imread('meshy/boy_big.png'); a=cv2.imread('meshy/boy_v2_raw.img').astype(np.float32); c=b[84:1456,120:2644].astype(np.float32)            # inside the painted wooden frame
+b=cv2.imread('meshy/boy_big_nohand.png'); a=cv2.imread('meshy/boy_v2_raw.img').astype(np.float32); c=b[84:1456,120:2644].astype(np.float32)            # inside the painted wooden frame
 s=1.05; c=cv2.resize(c,None,fx=s/2,fy=s*.48,interpolation=cv2.INTER_AREA); h,w=c.shape[:2]
 base=np.median(np.concatenate([a[60:120,80:240].reshape(-1,3),a[60:120,1180:1300].reshape(-1,3)]),0)
 r=np.random.default_rng(4); n=sum(cv2.resize(r.normal(size=(k,2*k)).astype(np.float32),(2048,1024),interpolation=cv2.INTER_CUBIC)*q for k,q in((5,2.2),(18,1.4),(256,1.2),(1024,1.5)))
