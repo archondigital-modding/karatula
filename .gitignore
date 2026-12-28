@@ -1,0 +1,7 @@
+__pycache__/
+bin/
+obj/
+Kit/ads/marks/
+Kit/ads/signs/
+Kit/ads/sheet.png
+_to_delete/

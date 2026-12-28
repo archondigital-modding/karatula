@@ -1,0 +1,7 @@
+{
+  "sharedAssets": {
+    "*{Model}/_BaseColorMap": "../KRTTagulan/KRTTagulan_BaseColor.png",
+    "*{Model}/_NormalMap": "../KRTMalabananTruth/KRTMalabananTruth_Normal.png",
+    "*{Model}/_MaskMap": "../KRTMalabananTruth/KRTMalabananTruth_MaskMap.png"
+  }
+}

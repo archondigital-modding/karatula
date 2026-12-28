@@ -1,0 +1,1278 @@
+{
+ "sizes": {
+  "Large": {
+   "frame": "BillboardLarge01",
+   "how": "rooftop"
+  },
+  "Huge": {
+   "frame": "BillboardHuge02",
+   "how": "rooftop, huge"
+  },
+  "Tall": {
+   "frame": "BillboardHuge01",
+   "how": "rooftop, huge, with catwalk"
+  },
+  "Wall": {
+   "frame": "BillboardWallLarge02",
+   "how": "on a wall"
+  },
+  "WallHuge": {
+   "frame": "BillboardWallHuge01",
+   "how": "on a wall, huge"
+  },
+  "WallSmall": {
+   "frame": "BillboardWallMedium01",
+   "how": "on a wall, small"
+  }
+ },
+ "boards": [
+  {
+   "mesh": "KRTMalabananTruth",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (rooftop)"
+  },
+  {
+   "mesh": "KRTMalabananTruthHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTMalabananTruthTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTMalabananTruthWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (on a wall)"
+  },
+  {
+   "mesh": "KRTMalabananTruthWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTMalabananTruthWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 100,
+   "name": "Malabanan, The truth goes in (on a wall, small)"
+  },
+  {
+   "mesh": "KRTMalabananBridge",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 100,
+   "name": "Malabanan, The bridge (rooftop)"
+  },
+  {
+   "mesh": "KRTMalabananBridgeHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 100,
+   "name": "Malabanan, The bridge (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTMalabananBridgeTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 100,
+   "name": "Malabanan, The bridge (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTMalabananBridgeWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 100,
+   "name": "Malabanan, The bridge (on a wall)"
+  },
+  {
+   "mesh": "KRTMalabananBridgeWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 100,
+   "name": "Malabanan, The bridge (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTMalabananBridgeWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 100,
+   "name": "Malabanan, The bridge (on a wall, small)"
+  },
+  {
+   "mesh": "KRTRatsilog",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Ratsilog (rooftop)"
+  },
+  {
+   "mesh": "KRTRatsilogHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Ratsilog (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTRatsilogTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Ratsilog (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTRatsilogWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Ratsilog (on a wall)"
+  },
+  {
+   "mesh": "KRTRatsilogWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Ratsilog (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTRatsilogWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Ratsilog (on a wall, small)"
+  },
+  {
+   "mesh": "KRTMeowsilog",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Meowsilog (rooftop)"
+  },
+  {
+   "mesh": "KRTMeowsilogHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Meowsilog (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTMeowsilogTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Meowsilog (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTMeowsilogWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Meowsilog (on a wall)"
+  },
+  {
+   "mesh": "KRTMeowsilogWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Meowsilog (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTMeowsilogWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Meowsilog (on a wall, small)"
+  },
+  {
+   "mesh": "KRTManok",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Bida Manok (rooftop)"
+  },
+  {
+   "mesh": "KRTManokHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Bida Manok (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTManokTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Bida Manok (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTManokWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Bida Manok (on a wall)"
+  },
+  {
+   "mesh": "KRTManokWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Bida Manok (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTManokWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Bida Manok (on a wall, small)"
+  },
+  {
+   "mesh": "KRTMart",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "24 Oras Mart (rooftop)"
+  },
+  {
+   "mesh": "KRTMartHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "24 Oras Mart (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTMartTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "24 Oras Mart (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTMartWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "24 Oras Mart (on a wall)"
+  },
+  {
+   "mesh": "KRTMartWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "24 Oras Mart (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTMartWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "24 Oras Mart (on a wall, small)"
+  },
+  {
+   "mesh": "KRTPautang",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (rooftop)"
+  },
+  {
+   "mesh": "KRTPautangHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTPautangTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTPautangWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (on a wall)"
+  },
+  {
+   "mesh": "KRTPautangWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTPautangWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Pautangna and Pautangnanaman (on a wall, small)"
+  },
+  {
+   "mesh": "KRTSisig",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Planet Sisig (rooftop)"
+  },
+  {
+   "mesh": "KRTSisigHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Planet Sisig (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTSisigTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Planet Sisig (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTSisigWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Planet Sisig (on a wall)"
+  },
+  {
+   "mesh": "KRTSisigWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Planet Sisig (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTSisigWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Planet Sisig (on a wall, small)"
+  },
+  {
+   "mesh": "KRTLaba",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "LabadabaDoo (rooftop)"
+  },
+  {
+   "mesh": "KRTLabaHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "LabadabaDoo (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTLabaTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "LabadabaDoo (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTLabaWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "LabadabaDoo (on a wall)"
+  },
+  {
+   "mesh": "KRTLabaWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "LabadabaDoo (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTLabaWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "LabadabaDoo (on a wall, small)"
+  },
+  {
+   "mesh": "KRTShoge",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Hotel Shoge (rooftop)"
+  },
+  {
+   "mesh": "KRTShogeHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Hotel Shoge (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTShogeTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Hotel Shoge (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTShogeWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Hotel Shoge (on a wall)"
+  },
+  {
+   "mesh": "KRTShogeWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Hotel Shoge (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTShogeWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Hotel Shoge (on a wall, small)"
+  },
+  {
+   "mesh": "KRTBalikan",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Balikan Travel (rooftop)"
+  },
+  {
+   "mesh": "KRTBalikanHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Balikan Travel (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTBalikanTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Balikan Travel (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTBalikanWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Balikan Travel (on a wall)"
+  },
+  {
+   "mesh": "KRTBalikanWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Balikan Travel (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTBalikanWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Balikan Travel (on a wall, small)"
+  },
+  {
+   "mesh": "KRTPasado",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (rooftop)"
+  },
+  {
+   "mesh": "KRTPasadoHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTPasadoTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTPasadoWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (on a wall)"
+  },
+  {
+   "mesh": "KRTPasadoWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTPasadoWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Basta Pasado Training Center (on a wall, small)"
+  },
+  {
+   "mesh": "KRTBoyet",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Boyet's Sound (rooftop)"
+  },
+  {
+   "mesh": "KRTBoyetHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Boyet's Sound (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTBoyetTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Boyet's Sound (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTBoyetWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Boyet's Sound (on a wall)"
+  },
+  {
+   "mesh": "KRTBoyetWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Boyet's Sound (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTBoyetWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Boyet's Sound (on a wall, small)"
+  },
+  {
+   "mesh": "KRTKahapon",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (rooftop)"
+  },
+  {
+   "mesh": "KRTKahaponHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTKahaponTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTKahaponWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (on a wall)"
+  },
+  {
+   "mesh": "KRTKahaponWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTKahaponWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Gran Hotel Kahapon (on a wall, small)"
+  },
+  {
+   "mesh": "KRTGising",
+   "group": "Ads",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Gising Pa Security (rooftop)"
+  },
+  {
+   "mesh": "KRTGisingHuge",
+   "group": "Ads",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Gising Pa Security (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTGisingTall",
+   "group": "Ads",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Gising Pa Security (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTGisingWall",
+   "group": "Ads",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Gising Pa Security (on a wall)"
+  },
+  {
+   "mesh": "KRTGisingWallHuge",
+   "group": "Ads",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Gising Pa Security (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTGisingWallSmall",
+   "group": "Ads",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Gising Pa Security (on a wall, small)"
+  },
+  {
+   "mesh": "KRTBoyBastos",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Boy Bastos (rooftop)"
+  },
+  {
+   "mesh": "KRTBoyBastosHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Boy Bastos (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTBoyBastosTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Boy Bastos (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTBoyBastosWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Boy Bastos (on a wall)"
+  },
+  {
+   "mesh": "KRTBoyBastosWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Boy Bastos (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTBoyBastosWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Boy Bastos (on a wall, small)"
+  },
+  {
+   "mesh": "KRTLigaya",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Ligaya (rooftop)"
+  },
+  {
+   "mesh": "KRTLigayaHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Ligaya (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTLigayaTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Ligaya (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTLigayaWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Ligaya (on a wall)"
+  },
+  {
+   "mesh": "KRTLigayaWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Ligaya (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTLigayaWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Ligaya (on a wall, small)"
+  },
+  {
+   "mesh": "KRTSweldo",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (rooftop)"
+  },
+  {
+   "mesh": "KRTSweldoHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTSweldoTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTSweldoWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (on a wall)"
+  },
+  {
+   "mesh": "KRTSweldoWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTSweldoWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Thank God It's Sweldo (on a wall, small)"
+  },
+  {
+   "mesh": "KRTTagulan",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (rooftop)"
+  },
+  {
+   "mesh": "KRTTagulanHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTTagulanTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTTagulanWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (on a wall)"
+  },
+  {
+   "mesh": "KRTTagulanWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTTagulanWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Tag-ulan sa Escolta (on a wall, small)"
+  },
+  {
+   "mesh": "KRTBalete",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (rooftop)"
+  },
+  {
+   "mesh": "KRTBaleteHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTBaleteTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTBaleteWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (on a wall)"
+  },
+  {
+   "mesh": "KRTBaleteWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTBaleteWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Balete sa Ika-13 Kanto (on a wall, small)"
+  },
+  {
+   "mesh": "KRTTatlongItlog",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (rooftop)"
+  },
+  {
+   "mesh": "KRTTatlongItlogHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTTatlongItlogTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTTatlongItlogWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (on a wall)"
+  },
+  {
+   "mesh": "KRTTatlongItlogWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTTatlongItlogWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Tatlong Itlog, Isang Kawali! (on a wall, small)"
+  },
+  {
+   "mesh": "KRTDambuhala",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (rooftop)"
+  },
+  {
+   "mesh": "KRTDambuhalaHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTDambuhalaTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTDambuhalaWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (on a wall)"
+  },
+  {
+   "mesh": "KRTDambuhalaWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTDambuhalaWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Dambuhala ng Ilog Pasig (on a wall, small)"
+  },
+  {
+   "mesh": "KRTDiwata",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (rooftop)"
+  },
+  {
+   "mesh": "KRTDiwataHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTDiwataTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTDiwataWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (on a wall)"
+  },
+  {
+   "mesh": "KRTDiwataWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTDiwataWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Diwata ng Bulkan (on a wall, small)"
+  },
+  {
+   "mesh": "KRTIronVerdict",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Iron Verdict 2 (rooftop)"
+  },
+  {
+   "mesh": "KRTIronVerdictHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Iron Verdict 2 (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTIronVerdictTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Iron Verdict 2 (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTIronVerdictWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Iron Verdict 2 (on a wall)"
+  },
+  {
+   "mesh": "KRTIronVerdictWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Iron Verdict 2 (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTIronVerdictWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Iron Verdict 2 (on a wall, small)"
+  },
+  {
+   "mesh": "KRTKamao",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (rooftop)"
+  },
+  {
+   "mesh": "KRTKamaoHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTKamaoTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTKamaoWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (on a wall)"
+  },
+  {
+   "mesh": "KRTKamaoWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTKamaoWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Kamao ng Mami Master (on a wall, small)"
+  },
+  {
+   "mesh": "KRTBistado",
+   "group": "Movies",
+   "size": "Large",
+   "frame": "BillboardLarge01",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (rooftop)"
+  },
+  {
+   "mesh": "KRTBistadoHuge",
+   "group": "Movies",
+   "size": "Huge",
+   "frame": "BillboardHuge02",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (rooftop, huge)"
+  },
+  {
+   "mesh": "KRTBistadoTall",
+   "group": "Movies",
+   "size": "Tall",
+   "frame": "BillboardHuge01",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (rooftop, huge, with catwalk)"
+  },
+  {
+   "mesh": "KRTBistadoWall",
+   "group": "Movies",
+   "size": "Wall",
+   "frame": "BillboardWallLarge02",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (on a wall)"
+  },
+  {
+   "mesh": "KRTBistadoWallHuge",
+   "group": "Movies",
+   "size": "WallHuge",
+   "frame": "BillboardWallHuge01",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (on a wall, huge)"
+  },
+  {
+   "mesh": "KRTBistadoWallSmall",
+   "group": "Movies",
+   "size": "WallSmall",
+   "frame": "BillboardWallMedium01",
+   "chance": 60,
+   "name": "Bistado Ka Na! and Puso sa Tricycle (on a wall, small)"
+  }
+ ]
+}
