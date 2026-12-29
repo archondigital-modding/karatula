@@ -4,7 +4,7 @@
 
 **Version:** 0.2.0-beta
 
-**Paradox Mods number:** none yet
+**Paradox Mods number:** 175027 (Private since 29 December 2026)
 
 **Short description:** Filipino billboards: hand-painted movie boards like Manila's old ones, and ads of brands that do not exist. On any roof or wall, by hand or by themselves.
 
