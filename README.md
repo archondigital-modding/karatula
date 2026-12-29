@@ -7,7 +7,7 @@
 ![The ads](docs/ads.jpg)
 ![The movies](docs/movies.jpg)
 
-**Early test version**, for game version 1.7.0.
+**Get it:** subscribe to [Karatula: Filipino Billboards](https://mods.paradoxplaza.com/mods/175027/Windows) on Paradox Mods. One subscribe brings everything. It is a beta, for game version 1.7.
 
 - **26 pictures:** 13 made-up brands, two for Malabanan, and 11 movies. The figures on the movie boards were painted with an image generator (Meshy).
 - **Six sizes each**, on the game's own frames: on the roof (9 m, 13 m, and 13 m with a catwalk) and on the wall (4, 8 and 13 m).
@@ -46,7 +46,7 @@ Kalye, a pack of Manila row buildings that is not out yet, has places of its own
 
 `Kit/ads/draw_billboards.py` and `Kit/movies/draw_movies.py` draw the ones that are here.
 
-## Install for testing
+## Build it yourself
 
 1. Close the game. Import the folders in `Assets/` with the asset editor. All of them have to be there while you do: they share their textures.
 2. `dotnet build Mod/Karatula.csproj -c Release -p:ManagedPath="<game>/Cities2_Data/Managed"`

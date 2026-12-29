@@ -63,5 +63,5 @@ All brands, films, people and companies on the boards are made up. Some are joke
 	<ChangeLog Value="First public beta." />
 	<ExternalLink Type="github" Url="https://github.com/archondigital-modding/karatula" />
 	<!-- Private, Unlisted or Public. Private first: only you can see it. -->
-	<AccessLevel Value="Private" />
+	<AccessLevel Value="Public" />
 </Publish>
