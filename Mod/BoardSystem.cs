@@ -69,6 +69,7 @@ namespace Karatula
         private void Make(Dictionary<string, StaticObjectPrefab> frames, Dictionary<string, RenderPrefab> pictures)
         {
             int made = 0, there = 0; var any = new Dictionary<string, StaticObjectPrefab>(StringComparer.Ordinal); var words = new Dictionary<string, string>(); var missing = new List<string>();
+            if (_lamp == null) _lamp = frames.Values.Where(f => f.Has<EffectSource>()).SelectMany(f => f.GetComponent<EffectSource>().m_Effects).Select(e => e.m_Effect).FirstOrDefault(e => e != null && e.name == Lamp);
             foreach (var size in ((JObject)_data["sizes"]).Properties())
                 foreach (var kind in new[] { ("Any", "anything"), ("AnyAd", "any made-up brand"), ("AnyMovie", "any movie") })
                 {
@@ -100,9 +101,36 @@ namespace Karatula
         /// <summary>The names that Kalye 0.5.0 had for them, so that a city with some placed by hand keeps them.</summary>
         private static string Old(string size, string large) => size == "Large" ? large : size == "WallHuge" ? "Wallhuge" : size == "WallSmall" ? "Wallsmall" : size;
 
-        private static StaticObjectPrefab Copy(StaticObjectPrefab frame, string name, string size, string old)
+        // The lamps of the game's frames leave the upper half of the big ones in the dark and bleach the smaller ones, and two frames have none at all.
+        // So ours get the same lamp in other places: across, up and out from the frame in metres, how far it is tilted up in degrees, and how strong.
+        private const string Lamp = "BillboardLightSource01";
+        private static readonly Dictionary<string, (float[] across, float up, float front, float tilt, float strength)[]> Lamps = new Dictionary<string, (float[], float, float, float, float)[]>
         {
-            var p = (StaticObjectPrefab)frame.Clone(name);
+            ["Large"] = new[] { (new[] { 2.7f, 0f, -2.7f }, 1.3f, 1.8f, 55f, 0.3f) },
+            ["Tall"] = new[] { (new[] { 4.5f, 0f, -4.5f }, 2.8f, 4.6f, 50f, 0.55f), (new[] { 4.5f, 0f, -4.5f }, 6.2f, 5.2f, 15f, 0.75f) },
+            ["Huge"] = new[] { (new[] { 4.5f, 0f, -4.5f }, 0.8f, 4.6f, 50f, 0.55f), (new[] { 4.5f, 0f, -4.5f }, 4.2f, 5.2f, 15f, 0.75f) },
+            ["Wall"] = new[] { (new[] { 2.4f, 0f, -2.4f }, 1.8f, 1.9f, -65f, 0.45f) },
+            ["WallHuge"] = new[] { (new[] { 4.3f, 1.4f, -1.4f, -4.3f }, 3.3f, 2.2f, -65f, 0.6f), (new[] { 4.3f, 0f, -4.3f }, -0.2f, 3f, -12f, 0.5f) },
+            ["WallSmall"] = new[] { (new[] { 0f }, 0.9f, 2f, -25f, 0.3f) },
+        };
+        private EffectPrefab _lamp;
+
+        private void Light(StaticObjectPrefab p, string size)
+        {
+            if (_lamp == null || !Lamps.TryGetValue(size, out var rows)) return;   // the lamp is gone from the game: ours keep what their frame has
+            var lights = new List<EffectSource.EffectSettings>();
+            foreach (var row in rows)
+                foreach (float x in row.across)
+                {
+                    float t = math.radians(row.tilt);
+                    lights.Add(new EffectSource.EffectSettings { m_Effect = _lamp, m_PositionOffset = new float3(x, row.up, row.front), m_Rotation = quaternion.LookRotation(new float3(0f, math.sin(t), -math.cos(t)), math.up()), m_Scale = new float3(1f), m_Intensity = row.strength });
+                }
+            p.Remove<EffectSource>(); p.AddComponent<EffectSource>().m_Effects = lights;
+        }
+
+        private StaticObjectPrefab Copy(StaticObjectPrefab frame, string name, string size, string old)
+        {
+            var p = (StaticObjectPrefab)frame.Clone(name); Light(p, size);
             p.Remove<ObsoleteIdentifiers>(); p.Remove<Unlockable>(); p.Remove<UIObject>(); p.Remove<AssetPackItem>();
             p.Remove<PlaceholderObject>(); p.Remove<SpawnableObject>(); p.Remove<SpawnableBrandDummy>(); p.Remove<EditorAssetCategoryOverride>();
             p.Remove<PlaceableObject>(); p.AddComponent<PlaceableObject>().m_ConstructionCost = 0u;
