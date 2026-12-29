@@ -111,7 +111,7 @@ namespace Karatula
             ["Huge"] = new[] { (new[] { 4.5f, 0f, -4.5f }, 0.8f, 4.6f, 50f, 0.55f), (new[] { 4.5f, 0f, -4.5f }, 4.2f, 5.2f, 15f, 0.75f) },
             ["Wall"] = new[] { (new[] { 2.4f, 0f, -2.4f }, 1.8f, 1.9f, -65f, 0.45f) },
             ["WallHuge"] = new[] { (new[] { 4.3f, 1.4f, -1.4f, -4.3f }, 3.3f, 2.2f, -65f, 0.6f), (new[] { 4.3f, 0f, -4.3f }, -0.2f, 3f, -12f, 0.5f) },
-            ["WallSmall"] = new[] { (new[] { 0f }, 0.9f, 2f, -25f, 0.3f) },
+            ["WallSmall"] = new[] { (new[] { 0.9f, -0.9f }, 1f, 1.2f, -52f, 0.25f) },
         };
         private EffectPrefab _lamp;
 

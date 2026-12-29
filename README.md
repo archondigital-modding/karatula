@@ -2,6 +2,8 @@
 
 *Karatula* is Filipino for a sign. Billboards for Cities: Skylines II: ads of Filipino brands that do not exist, and hand-painted movie boards like the ones that used to line the avenues of Manila. Put them on any roof or wall, or let them go up by themselves.
 
+![Boy Bastos and Ligaya on a roof in Manila, at night](docs/hatinggabi-night.jpg)
+![Painted movies on roofs and walls along a street](docs/street-night.jpg)
 ![The ads](docs/ads.jpg)
 ![The movies](docs/movies.jpg)
 
@@ -9,7 +11,7 @@
 
 - **26 pictures:** 13 made-up brands, two for Malabanan, and 11 movies. The figures on the movie boards were painted with an image generator (Meshy).
 - **Six sizes each**, on the game's own frames: on the roof (9 m, 13 m, and 13 m with a catwalk) and on the wall (4, 8 and 13 m).
-- Every movie board says COMING SOON or NOW SHOWING.
+- Every movie board says COMING SOON or NOW SHOWING. All have their own lamps, so you can read the whole picture at night.
 
 ## By hand
 
@@ -19,7 +21,7 @@ This works for the game's own billboards too. While a billboard is in your hand,
 
 ## By themselves
 
-Where somebody sees them: near a junction, along a wide road or in sight of a highway, and now and then on a building of level 5. The mod looks for a level spot near the front of the roof, 5 to 21 m above the street, with nothing standing on it. It only does so for buildings that grow in zones, and when the camera comes by, because the game does not know the shape of a roof far away.
+Where somebody sees them: near a junction, along a wide road or in sight of a highway, and now and then on a building of level 5. The mod looks for a level spot near the front of the roof, 5 to 21 m above the street, with nothing standing on it. It only does so for buildings that grow in zones, and when the camera comes by, because the game does not know the shape of a roof far away. Many of the game's roofs have no such spot, so do not expect them everywhere.
 
 - Two are never closer than 30 m, and the same picture does not come back within 250 m if there is another one.
 - They come down with their building, and when it changes into another one.

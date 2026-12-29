@@ -21,6 +21,7 @@
 - 26 pictures: 11 painted movies, 13 made-up brands, and two for Malabanan Strategic Communications.
 - Six sizes of each, on the game's own frames: three for the roof (9 m, 13 m, and 13 m with a catwalk) and three for the wall (4, 8 and 13 m).
 - Every movie is either COMING SOON or NOW SHOWING.
+- Lamps of their own, so you can read the whole picture at night.
 
 **By hand**
 
@@ -28,7 +29,7 @@ Search for "Karatula" in Find It. Point at a roof or a wall and the billboard sn
 
 **By themselves**
 
-Billboards also go up on flat roofs near junctions, wide roads and highways, on buildings that grow in zones. One that you bulldoze stays away. Under Options, Karatula, you can switch this off, choose how many, choose between brands, movies and the game's own ads, or take them all down.
+Billboards also go up on flat roofs near junctions, wide roads and highways, on buildings that grow in zones. Many of the game's roofs have no free level spot for one, so do not expect them everywhere. One that you bulldoze stays away. Under Options, Karatula, you can switch this off, choose how many, choose between brands, movies and the game's own ads, or take them all down.
 
 **What you need**
 
@@ -40,6 +41,8 @@ Billboards also go up on flat roofs near junctions, wide roads and highways, on 
 - Your save remembers the billboards in it: keep the mod installed for cities that use it.
 - Billboards go up by themselves from the start, when the camera comes near. Switch that off under Options if you only want to place them by hand.
 - While a billboard is in your hand, the game does not refuse it for touching a building, so look out where you put it.
+
+The Manila shophouses in the pictures are from Kalye, another mod of mine that is not out yet. Karatula works on any building.
 
 If something looks wrong, please report it on GitHub with a screenshot and your Karatula.log (in the game's Logs folder).
 
