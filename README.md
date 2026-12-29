@@ -9,6 +9,8 @@
 
 **Get it:** subscribe to [Karatula: Filipino Billboards](https://mods.paradoxplaza.com/mods/175027/Windows) on Paradox Mods. One subscribe brings everything. It is a beta, for game version 1.7.
 
+**By hand:** download [Karatula 0.2.0-beta](https://github.com/archondigital-modding/karatula/releases/tag/v0.2.0-beta), close the game and unpack the zip into `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods\`, so that you get `Mods\Karatula\Karatula.dll`. Use one or the other, not both, or everything loads twice.
+
 - **26 pictures:** 13 made-up brands, two for Malabanan, and 11 movies. The figures on the movie boards were painted with an image generator (Meshy).
 - **Six sizes each**, on the game's own frames: on the roof (9 m, 13 m, and 13 m with a catwalk) and on the wall (4, 8 and 13 m).
 - Every movie board says COMING SOON or NOW SHOWING. All have their own lamps, so you can read the whole picture at night.
